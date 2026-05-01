@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+logs/
+plugins/
+postgres_data/
+.env
+.DS_Store
+*.swp
